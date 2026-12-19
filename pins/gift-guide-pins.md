@@ -111,3 +111,31 @@ Raw image URLs point at the published GitHub Pages repository on `main`.
 - Title: Stop wrapping two gifts that do not belong together. Shop pairs, sold separately.
 - Description: Hearthkind gift sets are pairs meant to be given together. Open the set, then open each piece in the shop. Each item is sold on its own. Contains affiliate links.
 - Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/gift-sets/
+
+## Christmas, last-minute, and New Year's gifts
+
+Draft pins for the Christmas guide on the `christmas-guide` branch. These images are not on `main` until that branch is approved. Raw URLs below point at the branch.
+
+### Draft pin 1
+
+- Image path: `/pins/christmas-draft-1.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/christmas-guide/pins/christmas-draft-1.png
+- Title: Stop waiting for the perfect week. A Christmas and last-minute gift list.
+- Description: A short Christmas and last-minute gift guide: a pine hat, a winter mug, a crewneck, a hot water bottle, a water bottle, and red taper candles. Check the delivery date at checkout. Shop pieces are made to order. Contains affiliate links.
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/christmas/
+
+### Draft pin 2
+
+- Image path: `/pins/christmas-draft-2.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/christmas-guide/pins/christmas-draft-2.png
+- Title: Stop buying generic holiday gifts. A pine hat, a winter mug, and a quiet crewneck.
+- Description: Pieces from our shop for Christmas: a Twin Pines hat at $29.99, an Evergreen mug at $17.99, and a Winter Pine crewneck at $36.99. These print-on-demand pieces are made to order. Check the delivery date at checkout. Contains affiliate links.
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/christmas/
+
+### Draft pin 3
+
+- Image path: `/pins/christmas-draft-3.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/christmas-guide/pins/christmas-draft-3.png
+- Title: Stop ending the year with an empty table. A short New Year's gift list.
+- Description: A New Year's section with a fireworks print, a Midnight Toast tote, a Pine and Quiet mug, and a short card game. Shop pieces are made to order. Check the delivery date at checkout. Contains affiliate links.
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/christmas/
