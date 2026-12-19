@@ -25,17 +25,18 @@ jobs:
         uses: actions/checkout@v4
       - name: Prepare the Pages artifact
         run: |
-          mkdir -p _site
-          cp -a . _site/
-          rm -rf _site/.git _site/.github _site/_site
-          test -f _site/.nojekyll
-          test -f _site/index.html
+          mkdir -p "$RUNNER_TEMP/site"
+          tar --exclude=.git --exclude=.github --exclude=_site -cf - . | tar -xf - -C "$RUNNER_TEMP/site"
+          test -f "$RUNNER_TEMP/site/.nojekyll"
+          test -f "$RUNNER_TEMP/site/index.html"
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: ${{ runner.temp }}/site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
