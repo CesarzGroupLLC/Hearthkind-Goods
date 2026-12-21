@@ -1,5 +1,83 @@
 # Gift-guide pins
 
+## New realistic pins (Dec 20, 2026): New Year's first
+
+Realistic vertical pin images (1000x1500) with a headline. New Year's pins are listed first. Board names are suggestions; use an existing board if the named one does not exist yet.
+
+### New pin 1: New Year's Eve Host Gifts
+
+- Image path: `/pins/nye-host-gifts.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/main/pins/nye-host-gifts.png
+- Title: New Year's Eve host gifts: champagne coupe glasses, a long charcuterie board, party decor, and games for the countdown.
+- Description: Hosting New Year's Eve? Coupe glasses for the midnight toast, a long acacia board for the snack spread, party decor, and games to play between countdowns. Check the delivery date on Amazon. Contains affiliate links.
+- Board: New Year's Gifts & Decor
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/new-years/
+
+### New pin 2: New Year's Gifts & Party Touches
+
+- Image path: `/pins/nye-party-touches.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/main/pins/nye-party-touches.png
+- Title: New Year's gifts and party touches: black and gold decor, balloons, and host gifts for the countdown.
+- Description: Party decor and host gifts for New Year's Eve, plus fresh-start picks for January. Amazon picks come first in the guide. Check the delivery date on Amazon. Contains affiliate links.
+- Board: New Year's Gifts & Decor
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/new-years/
+
+### New pin 3: New Year's Eve Party Essentials
+
+- Image path: `/pins/nye-party-essentials.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/main/pins/nye-party-essentials.png
+- Title: New Year's Eve party essentials: decor, champagne glasses, a snack board, and games.
+- Description: Everything for the New Year's Eve table: party decoration kits, coupe glasses, a charcuterie board, and games for a group. Check the delivery date on Amazon. Contains affiliate links.
+- Board: New Year's Gifts & Decor
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/new-years/
+
+### New pin 4: 2027 Planners & Fresh Start Gifts
+
+- Image path: `/pins/nye-planners.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/main/pins/nye-planners.png
+- Title: 2027 planners and fresh start gifts: planners, journals, and organization picks for the new year.
+- Description: Starting 2027 with a plan? A weekly and monthly 2027 planner, a linen journal for goals and lists, and more fresh-start picks. Check the delivery date on Amazon. Contains affiliate links.
+- Board: New Year's Gifts & Decor
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/new-years/
+
+### New pin 5: Fitness Gifts for New Year Goals
+
+- Image path: `/pins/nye-fitness.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/main/pins/nye-fitness.png
+- Title: Fitness gifts for New Year goals: resistance bands and an insulated water bottle for home workouts.
+- Description: Resolution gear for January: a set of resistance loop bands with a carry bag and an insulated water bottle for workouts and walks. Check the delivery date on Amazon. Contains affiliate links.
+- Board: New Year's Gifts & Decor
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/new-years/
+
+### New pin 6: Self-Care Gifts for a Fresh Start
+
+- Image path: `/pins/nye-selfcare.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/main/pins/nye-selfcare.png
+- Title: Self-care gifts for a fresh start: sheet masks, under-eye patches, tea, and a quiet night in.
+- Description: A softer start to the year: sheet masks, under-eye patches, herbal tea, and cozy picks for a quiet night in after the party. Check the delivery date on Amazon. Contains affiliate links.
+- Board: New Year's Gifts & Decor
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/new-years/
+
+### New pin 7: Last-Minute Gifts That Still Arrive
+
+- Image path: `/pins/christmas-last-minute.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/main/pins/christmas-last-minute.png
+- Title: Last-minute Christmas gift ideas: cozy picks like a hot water bottle, an insulated bottle, and taper candles.
+- Description: Still shopping for Christmas? A short list with cozy Amazon picks and a few pieces from our shop. Check the delivery date on Amazon before you buy. Contains affiliate links.
+- Board: Christmas & Last-Minute Gifts
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/christmas/
+
+### New pin 8: Cozy Gifts Under $30
+
+- Image path: `/pins/winter-under-30.png`
+- Raw URL: https://raw.githubusercontent.com/CesarzGroupLLC/Hearthkind-Goods/main/pins/winter-under-30.png
+- Title: Cozy winter gift ideas: warm throws, slippers, candles, and a reading light.
+- Description: Cozy gifts for cold nights: wool throws, house slippers, beeswax tapers, and a clip-on reading light. Open the winter guide and pick one. Contains affiliate links.
+- Board: Cozy Winter Gifts
+- Destination: https://cesarzgroupllc.github.io/Hearthkind-Goods/guides/winter/
+
+The older line-drawing pin images in the sections below were replaced with realistic images at the same file paths.
+
 Two original pin images for each guide and for the gift-sets page. Images use the Hearthkind Goods mark and line drawings. They do not use retailer photos.
 
 Raw image URLs point at the published GitHub Pages repository on `main`.
