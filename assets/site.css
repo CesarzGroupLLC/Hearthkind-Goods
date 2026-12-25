@@ -59,6 +59,16 @@ main > h1 {
   background: var(--card);
   box-shadow: 4px 4px 0 var(--forest);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
+  overflow: hidden;
+}
+
+.guide-card img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center;
+  background: #efe6d8;
 }
 
 .guide-card:hover {
@@ -177,6 +187,21 @@ main > h1 {
     min-height: 36px;
     font-size: 0.94rem;
   }
+
+  .guide-card,
+  .featured-guide .guide-card {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .guide-card img {
+    aspect-ratio: 16 / 10;
+    height: auto;
+  }
+
+  .guide-card div {
+    padding: 0.85rem 0.95rem 1.05rem;
+  }
 }
 
 @media (min-width: 720px) {
@@ -190,7 +215,18 @@ main > h1 {
 
   .featured-guide .guide-card,
   .guide-card {
-    grid-template-columns: 8.6rem 1fr;
+    grid-template-columns: 11.2rem 1fr;
+    align-items: stretch;
+  }
+
+  .guide-card img {
+    aspect-ratio: 4 / 5;
+    min-height: 12rem;
+  }
+
+  .guide-card div {
+    padding: 0.95rem 1rem 1rem 0;
+    align-self: center;
   }
 
   .pick {
